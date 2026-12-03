@@ -2,6 +2,8 @@
 
 ### From “what is a repository?” to merging your first pull request.
 
+**▶ [Open the live course](https://science-wizard.github.io/github-from-zero/)** — no install, no sign-up.
+
 **GitHub From Zero** is an interactive, browser-based course that teaches Git and GitHub the way they are actually used: by typing commands, watching a real Git engine respond, and shipping work through a pull request.
 
 No installs. No slideshows. No risk of breaking a real repository.
@@ -87,12 +89,12 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 
 ```bash
 npm run dev       # start the dev server
-npm run build     # type-check and build to dist/
+npm run build     # type-check and build to docs/
 npm run preview   # serve the production build
 npm test          # run the simulator and curriculum tests
 ```
 
-The production build uses relative asset paths (`base: './'`) and `HashRouter`, so `dist/` can be hosted on any static host — including GitHub Pages from `main` / `docs` — without server rewrites.
+The production build uses relative asset paths (`base: './'`) and `HashRouter`, then writes to `docs/`. That folder is committed and served by GitHub Pages from `main` / `docs`, so the live site needs no server rewrites or deploy branch.
 
 ---
 
