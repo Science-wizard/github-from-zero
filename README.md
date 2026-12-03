@@ -1,240 +1,183 @@
 # 🚀 GitHub From Zero
 
-### From your first commit to your first collaborative software project.
+### From “what is a repository?” to merging your first pull request.
 
-Welcome to **GitHub From Zero**, a beginner-friendly, hands-on learning project designed to help students and aspiring developers understand Git, GitHub, and collaborative software development.
+**GitHub From Zero** is an interactive, browser-based course that teaches Git and GitHub the way they are actually used: by typing commands, watching a real Git engine respond, and shipping work through a pull request.
 
-Have you ever opened GitHub and wondered what repositories, branches, commits, pull requests, and merge conflicts actually mean?
+No installs. No slideshows. No risk of breaking a real repository.
 
-Have you ever wanted to participate in a hackathon but felt intimidated by the way developers collaborate?
-
-You're in the right place.
-
-This project takes you from absolute beginner to confidently contributing to collaborative software projects.
-
-**No previous Git or GitHub experience required.**
-
----
-
-## 🎯 Our Mission
-
-Our mission is to make collaborative software development accessible to everyone.
-
-We believe that learning Git and GitHub shouldn't involve blindly memorising commands. Instead, learners should understand the engineering concepts behind version control and experience them through practical exercises.
-
-We want every beginner to be able to:
-
-- Create and manage GitHub repositories.
-- Work with Git from their local machine.
-- Understand branches and version control.
-- Collaborate with other developers.
-- Submit and review pull requests.
-- Resolve merge conflicts.
-- Participate confidently in hackathons and open-source projects.
+- **21 short lessons** across **6 modules**
+- A **working Git simulator** — commits, branches, merges, remotes, stashes, resets, rebases and conflicts
+- A live **commit graph**, file tree, staging panel and terminal in every lab
+- A **GitHub-style pull request lab** where you open, review and merge a PR
+- A **conflict lab** that makes merge markers feel routine instead of scary
+- A searchable **cheat sheet**, XP/levels/badges, and progress stored locally
 
 ---
 
-## 👥 Who Is This For?
+## 🧠 Why this exists
 
-This project is particularly useful for:
+Most Git tutorials start with a list of commands. Beginners copy them, they work, and nothing sticks.
 
-- College students learning programming.
-- First-time hackathon participants.
-- Beginner software developers.
-- Students working on collaborative projects.
-- Anyone starting their open-source journey.
+This project starts with the problem each command solves:
 
----
+1. **Understand** — what the concept means.
+2. **Why** — the engineering problem it removes.
+3. **Visualise** — a graph, a diff, a file tree, a terminal.
+4. **Practise** — run the real command in a safe simulator.
+5. **Prove it** — complete a checklist that is verified by the engine, not by a “next” button.
 
-## 🗺️ Learning Roadmap
-
-Our learning journey is divided into progressive modules.
-
-### 01. Getting Started
-
-Understand the fundamentals before writing your first Git command.
-
-- What is Git?
-- What is GitHub?
-- Git vs GitHub.
-- What is version control?
-- Understanding repositories.
-- Creating your first GitHub repository.
-
-### 02. Git Fundamentals
-
-Learn how Git manages changes in your project.
-
-- Installing and configuring Git.
-- Cloning repositories.
-- Understanding local and remote repositories.
-- Git status.
-- Working directory and staging area.
-- Git add.
-- Git commit.
-- Git push.
-- Git pull.
-- Git fetch.
-
-### 03. Branching
-
-Learn how developers work independently on the same project.
-
-- What are branches?
-- Understanding the main branch.
-- Creating branches.
-- Switching between branches.
-- Naming conventions.
-- Deleting branches.
-- Keeping branches synchronised.
-
-### 04. Collaboration
-
-Learn how multiple developers contribute to one repository.
-
-- Inviting collaborators.
-- Cloning shared repositories.
-- Creating feature branches.
-- Submitting pull requests.
-- Reviewing code.
-- Requesting changes.
-- Approving pull requests.
-- Merging contributions.
-
-### 05. Advanced Git
-
-Understand common problems and more advanced workflows.
-
-- Understanding merge conflicts.
-- Resolving merge conflicts.
-- Git stash.
-- Git reset.
-- Git revert.
-- Git rebase.
-- Understanding Git history.
-
-### 06. Real-World Hackathon Workflow
-
-Put everything together in a simulated engineering team.
-
-- Organising a development team.
-- Assigning responsibilities.
-- Creating feature branches.
-- Managing parallel development.
-- Reviewing teammates' contributions.
-- Synchronising repositories.
-- Resolving conflicts.
-- Preparing the final submission.
+The goal is not memorising commands. It is being able to look at a repository and know what is going on.
 
 ---
 
-## 🧠 Our Teaching Philosophy
+## ✨ What is inside
 
-Every concept in this repository follows five principles:
+| Page | What it does |
+| --- | --- |
+| **Landing** | The pitch, the path and a live animated terminal demo |
+| **Learn** | The full six-module curriculum, with progress and next-up lesson |
+| **Lesson player** | Explanations, diagrams, quizzes, a command lab and a completion checklist |
+| **Playground** | A freeform sandbox with presets for status, branching, remotes, stash, undo and rebase |
+| **PR lab** | A GitHub pull request simulator: open, read the diff, approve, merge |
+| **Conflict lab** | Resolve a real two-file conflict and commit the merge |
+| **Cheat sheet** | 50+ commands grouped by intent, with search and copy-to-clipboard |
+| **Progress** | XP, levels, streaks, module breakdown and eight badges |
 
-1. **Understand:** Learn what the concept means.
-2. **Why:** Understand the engineering problem it solves.
-3. **Visualise:** Use diagrams and examples to build intuition.
-4. **Practice:** Execute commands on your own machine.
-5. **Challenge:** Complete an exercise independently.
-
-We don't want you to memorise commands.
-
-We want you to understand what happens behind them.
-
----
-
-## 🛠️ Prerequisites
-
-You don't need to be an experienced programmer.
-
-You'll need:
-
-- A computer running macOS, Windows, or Linux.
-- A GitHub account.
-- Git installed on your computer.
-- A code editor such as Visual Studio Code.
-- Basic familiarity with using a terminal.
-
-We'll guide you through the setup process.
+Everything runs in the browser. Lesson progress, XP, quiz answers and lab flags live in `localStorage`, so they survive a refresh — but not a cleared cache.
 
 ---
 
-## 💻 Getting Started
+## 🗺️ The path
 
-Clone this repository to your computer:
+### 01 · Getting Started — *the ideas before the commands*
+The save-point problem · Git vs GitHub · your first repository · the three trees.
+
+### 02 · Git Fundamentals — *the daily loop*
+Reading `git status` · staging deliberately · commits with a story · history and diffs · remotes, push, fetch and pull.
+
+### 03 · Branching — *parallel timelines*
+What a branch really is · create, switch, repeat · fast-forward merges · merge commits when histories diverge.
+
+### 04 · Collaboration — *working with other humans*
+How teams share code · pull requests as a review gate · review, revise, merge.
+
+### 05 · Advanced Git — *repair and rewrite*
+Merge conflicts · stash · reset, revert and reflog · rebase.
+
+### 06 · The Hackathon — *put it all together*
+A simulated team, a live repository and a feature to ship from branch to merged PR.
+
+---
+
+## 🛠️ Run it locally
+
+You need **Node.js 20+** and npm.
 
 ```bash
 git clone https://github.com/Science-wizard/github-from-zero.git
-```
-
-Navigate into the project:
-
-```bash
 cd github-from-zero
+npm install
+npm run dev
 ```
 
-Open it in Visual Studio Code:
+Open the URL Vite prints (usually `http://localhost:5173`).
+
+### Scripts
 
 ```bash
-code .
+npm run dev       # start the dev server
+npm run build     # type-check and build to dist/
+npm run preview   # serve the production build
+npm test          # run the simulator and curriculum tests
 ```
 
-Start with Module 01 and progress through the learning roadmap.
+The production build uses relative asset paths (`base: './'`) and `HashRouter`, so `dist/` can be hosted on any static host — including GitHub Pages from `main` / `docs` — without server rewrites.
+
+---
+
+## 🔬 How the simulator works
+
+The interesting part is that the labs are not scripted animations. `src/lib/git.ts` is a small Git engine:
+
+- repositories, commits, branches, `HEAD`, remotes and tracking branches
+- an index, a working tree and conflict state
+- `init`, `status`, `add`, `commit`, `log`, `diff`, `branch`, `switch` / `checkout`
+- `merge`, `push`, `fetch`, `pull`, `clone`, `remote`
+- `stash`, `reset`, `revert`, `rebase`, `restore`, `rm`
+- conflict markers, merge commits, fast-forwards, detached `HEAD`, `HEAD~n` and `HEAD^n`
+- realistic output, including the failures — a push that is rejected, a merge that stops, a commit with nothing staged
+
+Lesson tasks are declarative checks (`src/lib/checks.ts`) evaluated against the resulting repository state. There is no hidden “correct answer” button: if the graph and the files are right, the task is done. Every lesson’s official solution is also run in the test suite, so the curriculum cannot silently drift out of sync with the engine.
+
+The UI is built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4**, **framer-motion** and **lucide-react**.
+
+```
+src/
+  lib/
+    git.ts             the Git engine
+    checks.ts          declarative task validation
+    scenarios.ts       starting repository states
+    curriculum.ts      modules, lessons, navigation
+    progress.tsx       XP, levels, streaks, flags, localStorage
+    lessons/           module1.ts … module6.ts
+  components/
+    Terminal.tsx       the interactive shell
+    GitGraph.tsx       the live commit graph
+    FilePanel.tsx      working tree / staging area
+    Lab.tsx            scenario + terminal + graph + checklist
+    visuals.tsx        the concept diagrams
+    ui.tsx             shared primitives
+  pages/               Landing, Learn, Lesson, Playground, PullRequestLab,
+                       ConflictLab, Cheatsheet, Progress
+```
+
+---
+
+## ✅ Tests
+
+```bash
+npm test
+```
+
+The suite covers the engine (staging, merges, conflicts, remotes, stash, reset, rebase, revert) and the curriculum (every lesson is solvable with its published solution). Run it before opening a pull request.
 
 ---
 
 ## 🤝 Contributing
 
-Learning becomes more meaningful when we share knowledge.
+Contributions are welcome — especially from people who just learned the thing and remember what confused them.
 
-We welcome contributions from students, developers, and anyone interested in making GitHub easier to understand.
+Useful contributions:
 
-You can contribute by:
+- clearer explanations, better analogies, fewer assumptions
+- new diagrams or visual explanations
+- extra lab tasks and the checks to verify them
+- accessibility, keyboard and mobile improvements
+- bug reports with the exact commands that reproduce the problem
 
-- Improving existing explanations.
-- Adding beginner-friendly tutorials.
-- Creating visual diagrams.
-- Adding practical exercises.
-- Fixing documentation errors.
-- Sharing real-world Git workflows.
+### Workflow
 
-### Contribution workflow
-
-1. Fork this repository.
+1. Fork the repository.
 2. Clone your fork.
-3. Create a feature branch.
-4. Make your changes.
-5. Commit your changes.
-6. Push your branch.
-7. Open a pull request.
+3. Create a feature branch: `git switch -c feature/short-name`.
+4. Make the change.
+5. Run `npm test` and `npm run build`.
+6. Commit with a clear message and push the branch.
+7. Open a pull request describing the change and how you verified it.
 
-Please read our contribution guidelines before submitting your first contribution.
-
----
-
-## 🌱 Project Vision
-
-We want this repository to become a learning resource that students can discover, follow, and eventually contribute to themselves.
-
-Someone who doesn't understand GitHub today should be able to use this project to confidently collaborate on their first software project tomorrow.
-
-And perhaps, eventually, help someone else do the same.
+Please keep pull requests focused. One idea per PR is easier to review — and it is the same advice the course gives.
 
 ---
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+MIT. Use it, remix it, teach with it.
 
 ---
 
-## ⭐ Support the Project
+## ⭐ Support
 
-If this repository helps you understand Git and GitHub, consider giving it a star ⭐.
+If this made Git click, star the repository and send it to someone who is about to attend their first hackathon.
 
-Share it with friends who are learning programming or preparing for their first hackathon.
-
-Let's make collaborative software development easier for everyone.
-
-**Happy Learning. Happy Building. Happy Collaborating!** 🚀
+**Happy learning. Happy building. Happy collaborating.** 🚀
