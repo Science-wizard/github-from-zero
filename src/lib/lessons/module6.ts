@@ -44,6 +44,12 @@ export const module6: Module = {
         {
           type: 'callout',
           tone: 'engineer',
+          title: 'Before the first commit: agree on ownership',
+          text: 'A team moves faster when everyone knows what they own. Split the work by area — for example dashboard, data and docs — name one owner per area, announce what you are taking in the team chat, and keep a shared checklist. Ownership is not permission to silo; it is permission to stop guessing.',
+        },
+        {
+          type: 'callout',
+          tone: 'engineer',
           title: 'The unspoken skill: communication',
           text: 'The commands are the easy part. Good teams also announce what they are working on, keep branches small, review quickly, and never surprise each other with a giant merge at 1 a.m.',
         },
@@ -58,6 +64,12 @@ export const module6: Module = {
           tone: 'why',
           title: 'Why pull first?',
           text: 'Starting from the latest main means your branch includes your teammate’s work. It reduces conflicts and makes the eventual merge a simple fast-forward.',
+        },
+        {
+          type: 'callout',
+          tone: 'tip',
+          title: 'Final submission checklist',
+          text: 'Before you submit: main is green and pushed, the README says how to run the project, no secrets or huge files are committed, the demo data is ready, and every teammate can explain their part. A clean repository is part of the demo.',
         },
         {
           type: 'quiz',

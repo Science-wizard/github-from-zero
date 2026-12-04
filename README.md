@@ -50,25 +50,77 @@ Everything runs in the browser. Lesson progress, XP, quiz answers and lab flags 
 
 ---
 
-## 🗺️ The path
+## 🗺️ The full roadmap
+
+The original six-module roadmap is the spine of the course. Every item below is taught in a lesson, practised in a lab, or explained as a real-world step the browser simulator cannot perform.
 
 ### 01 · Getting Started — *the ideas before the commands*
-The save-point problem · Git vs GitHub · your first repository · the three trees.
+- **What is Git?** → lessons 1-1 and 1-2
+- **What is GitHub?** → lesson 1-2
+- **Git vs GitHub** → lesson 1-2
+- **What is version control?** → lesson 1-1
+- **Understanding repositories** → lesson 1-3
+- **Creating your first GitHub repository** → lesson 1-3 (local repository) and 2-5 (connect it to GitHub and push)
 
 ### 02 · Git Fundamentals — *the daily loop*
-Reading `git status` · staging deliberately · commits with a story · history and diffs · remotes, push, fetch and pull.
+- **Installing and configuring Git** → lesson 1-2 (configuration lab); installation is a real-world step, see the note below
+- **Cloning repositories** → lesson 4-1
+- **Understanding local and remote repositories** → lesson 2-5
+- **Git status** → lesson 2-1
+- **Working directory and staging area** → lessons 1-4 and 2-2
+- **Git add** → lesson 2-2
+- **Git commit** → lesson 2-3
+- **Git push** → lesson 2-5
+- **Git pull** → lesson 2-5
+- **Git fetch** → lesson 2-5
 
 ### 03 · Branching — *parallel timelines*
-What a branch really is · create, switch, repeat · fast-forward merges · merge commits when histories diverge.
+- **What are branches?** → lesson 3-1
+- **Understanding the main branch** → lesson 3-1
+- **Creating branches** → lesson 3-2
+- **Switching between branches** → lesson 3-2
+- **Naming conventions** → lesson 3-2
+- **Deleting branches** → lesson 3-3
+- **Keeping branches synchronised** → lesson 2-5 and the capstone in 6-1
 
 ### 04 · Collaboration — *working with other humans*
-How teams share code · pull requests as a review gate · review, revise, merge.
+- **Inviting collaborators** → lesson 4-1 (explained; see the note below)
+- **Cloning shared repositories** → lesson 4-1
+- **Creating feature branches** → lessons 4-1 and 4-2
+- **Submitting pull requests** → lesson 4-2 and the PR lab
+- **Reviewing code** → lesson 4-3 and the PR lab
+- **Requesting changes** → lesson 4-3
+- **Approving pull requests** → lesson 4-3 and the PR lab
+- **Merging contributions** → lesson 4-3 and the PR lab
 
 ### 05 · Advanced Git — *repair and rewrite*
-Merge conflicts · stash · reset, revert and reflog · rebase.
+- **Understanding merge conflicts** → lesson 5-1
+- **Resolving merge conflicts** → lesson 5-1 and the Conflict lab
+- **Git stash** → lesson 5-2
+- **Git reset** → lesson 5-3
+- **Git revert** → lesson 5-3
+- **Git rebase** → lesson 5-4
+- **Understanding Git history** → lessons 2-4 and 5-3 (including `git reflog`)
 
-### 06 · The Hackathon — *put it all together*
-A simulated team, a live repository and a feature to ship from branch to merged PR.
+### 06 · Real-World Hackathon Workflow — *put it all together*
+- **Organising a development team** → lesson 6-1
+- **Assigning responsibilities** → lesson 6-1
+- **Creating feature branches** → lesson 6-1
+- **Managing parallel development** → lesson 6-1
+- **Reviewing teammates’ contributions** → lessons 4-3 and 6-1, plus the PR lab
+- **Synchronising repositories** → lesson 6-1 (`git pull`, `git push`)
+- **Resolving conflicts** → lessons 5-1 and 6-1, plus the Conflict lab
+- **Preparing the final submission** → lesson 6-1
+
+### What the browser cannot do
+
+Three roadmap steps are real-world actions, not simulator commands. The course explains them, but you perform them on your own machine:
+
+- **Installing Git** → lesson 1-2 covers configuration; install Git from [git-scm.com/downloads](https://git-scm.com/downloads).
+- **Creating a repository on github.com** → lesson 2-5 shows `git remote add` and `git push`; the simulator uses a local remote.
+- **Inviting collaborators** → lesson 4-1 explains collaborator access versus forks; on GitHub it lives under **Settings → Collaborators**.
+
+Everything else in the roadmap is interactive.
 
 ---
 

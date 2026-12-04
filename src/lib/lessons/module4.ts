@@ -48,7 +48,7 @@ export const module4: Module = {
         },
         {
           type: 'p',
-          text: 'A third path sits between them: the repository owner adds you as a **collaborator**. You then have push access and work with branches directly — no fork needed.',
+          text: 'A third path sits between them: the repository owner adds you as a **collaborator** (on GitHub: **Settings → Collaborators → Add people**). You then have push access and work with branches directly — no fork needed.',
         },
         {
           type: 'code',

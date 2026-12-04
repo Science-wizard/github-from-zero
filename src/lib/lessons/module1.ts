@@ -152,6 +152,12 @@ export const module1: Module = {
         },
         {
           type: 'callout',
+          tone: 'info',
+          title: 'Install Git on your own machine',
+          text: 'Download Git from https://git-scm.com/downloads for macOS, Windows or Linux. This course runs in a simulator, so you can finish it without installing anything — but you will need Git locally to use these commands on a real project.',
+        },
+        {
+          type: 'callout',
           tone: 'tip',
           title: 'Careful with a public email',
           text: 'Your email appears in public commit history. If that bothers you, GitHub gives you a private `noreply` address you can use instead.',

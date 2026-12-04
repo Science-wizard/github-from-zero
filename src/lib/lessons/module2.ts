@@ -393,6 +393,12 @@ export const module2: Module = {
           text: '`git push -u origin main` sets `origin/main` as the upstream for your branch. After that, plain `git push` and `git pull` know where to go.',
         },
         {
+          type: 'callout',
+          tone: 'info',
+          title: 'Create the GitHub side',
+          text: 'On github.com, click **New repository**, give it a name and create it empty. Then connect your local repository with `git remote add origin <url>` and publish it with `git push -u origin main`. The simulator uses a local remote so you can practise the same commands without an account.',
+        },
+        {
           type: 'quiz',
           flagKey: 'quiz:2-5',
           question: '`git pull` is roughly which two commands combined?',
